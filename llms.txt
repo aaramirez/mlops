@@ -1,0 +1,34 @@
+# IA en producción (MLOps)
+
+> Lo que pasa después del cuaderno: versionar, entrenar de forma reproducible, servir, desplegar y vigilar modelos de aprendizaje automático y de lenguaje en producción.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mlops/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mlops/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mlops/temario.md)
+
+## Parte 1 · Del cuaderno al sistema
+
+- [01. Por qué falla un modelo](https://aaramirez.github.io/mlops/01-por-que-falla.md)
+- [02. Versionar](https://aaramirez.github.io/mlops/02-versionar.md)
+- [03. Entrenamiento reproducible](https://aaramirez.github.io/mlops/03-entrenamiento-reproducible.md)
+- [04. Feature stores](https://aaramirez.github.io/mlops/04-feature-stores.md)
+
+## Parte 2 · Servir y desplegar
+
+- [05. Servir modelos](https://aaramirez.github.io/mlops/05-servir-modelos.md)
+- [06. Desplegar modelos](https://aaramirez.github.io/mlops/06-desplegar-modelos.md)
+
+## Parte 3 · Operar
+
+- [07. Monitoreo y deriva](https://aaramirez.github.io/mlops/07-monitoreo.md)
+- [08. Reentrenamiento](https://aaramirez.github.io/mlops/08-reentrenamiento.md)
+
+## Parte 4 · Modelos de lenguaje y plataforma
+
+- [09. LLMOps](https://aaramirez.github.io/mlops/09-llmops.md)
+- [10. Prompts de producción](https://aaramirez.github.io/mlops/10-prompts-mlops-produccion.md)
+- [11. Plataforma y proyecto](https://aaramirez.github.io/mlops/11-plataforma.md)
